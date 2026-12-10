@@ -1,37 +1,33 @@
-# ShopEase - E-Commerce Landing Page
+# Personal Portfolio Website
 
-## About Project
-ShopEase is a modern and responsive
-E-Commerce Landing Page developed as part
-of the Oasis Infobyte Web Development Internship.
-**Live Demo:** [ShopEase Live Demo](https://tamilrandy488-source.github.io/OIBSIP/)
+## About
+A personal portfolio website developed as part of the Oasis Infobyte Web Development Internship.
+
 ## Technologies Used
 - HTML5
 - CSS3
 - JavaScript
+
 ## Features
-- Responsive Navigation Bar
-- Hero Section
-- Product Categories
-- Featured Products
-- Add to Cart Functionality
-- About and Contact Sections
+- Responsive Design
+- Home Section
+- About Me
+- Skills Section
+- Projects Section
+- Contact Section
+- Smooth Navigation
 
 ## Project Structure
 - index.html
 - style.css
 - script.js
-## How to Run
-1. Download the project.
-2. Open the project folder in VS Code.
-3. Open index.html using Live Server.
+- screenshot.png
 
-## Internship
-![ShopEase Landing Page Screenshot](Screenshot%202026-12-09%20200423.png)
-Oasis Infobyte - SIP
-Track: Web Development
-Task: Level 1 - Task 1
-Project: Landing Page
+## Internship Details
+- Organization: Oasis Infobyte
+- Track: Web Development
+- Level: Level 1
+- Task: Task 2 - Personal Portfolio
 
 ## Developed By
 Tamilselvan A
