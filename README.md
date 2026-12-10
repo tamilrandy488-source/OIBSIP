@@ -28,6 +28,9 @@ A personal portfolio website developed as part of the Oasis Infobyte Web Develop
 - Track: Web Development
 - Level: Level 1
 - Task: Task 2 - Personal Portfolio
-
+  ## Live Demo
+https://sparkly-pony-6d1a3b.netlify.app/
+## GitHub Repository
+https://github.com/tamilrandy488-source/OIBSIP
 ## Developed By
 Tamilselvan A
