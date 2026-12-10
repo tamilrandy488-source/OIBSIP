@@ -29,7 +29,7 @@ A personal portfolio website developed as part of the Oasis Infobyte Web Develop
 - Level: Level 1
 - Task: Task 2 - Personal Portfolio
   ## Live Demo
-https://sparkly-pony-6d1a3b.netlify.app/
+https://6b1ace504ec6daf7d2a2b03a--joyful-cupcake-78162f.netlify.app/
 ## GitHub Repository
 https://github.com/tamilrandy488-source/OIBSIP
 ## Developed By
